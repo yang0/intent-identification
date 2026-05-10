@@ -1,0 +1,20 @@
+{
+  "contractVersion": "intent_contract_v1",
+  "status": "NEEDS_CLARIFICATION",
+  "intent": {
+    "objective": "Find relevant YouTube content",
+    "targetSubject": "pilates",
+    "targetAudience": "",
+    "deliverable": "YouTube URLs",
+    "successCriteria": "",
+    "explorationAngles": [],
+    "constraints": {},
+    "mustInclude": [],
+    "mustExclude": []
+  },
+  "openQuestions": [
+    "Which audience should these videos represent?",
+    "Do you want daily-life vlogs, routines, podcasts, tutorials, or something else?",
+    "What counts as a long-enough video for this task?"
+  ]
+}

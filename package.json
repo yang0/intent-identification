@@ -1,0 +1,9 @@
+{
+  "name": "intent-identification",
+  "version": "1.0.0",
+  "description": "Clarify ambiguous requests into structured intent_contract_v1 for downstream skills",
+  "type": "module",
+  "scripts": {
+    "validate": "bun scripts/validate_intent_contract.js"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "contractVersion": "intent_contract_v1",
+  "status": "READY",
+  "intent": {
+    "objective": "Find YouTube URLs that represent the target audience's routines and product-adjacent language",
+    "targetSubject": "pilates",
+    "targetAudience": "young women interested in lifestyle-led pilates identity",
+    "deliverable": "a filtered list of long-form YouTube video URLs",
+    "successCriteria": "returned videos should be high-signal, long-form, and useful for downstream transcript mining",
+    "explorationAngles": [
+      "day in the life",
+      "vlog",
+      "routine"
+    ],
+    "constraints": {
+      "language": "en",
+      "minDurationSeconds": 1200,
+      "precisionMode": "precision-first",
+      "resultLimit": 12
+    },
+    "mustInclude": [
+      "pilates"
+    ],
+    "mustExclude": [
+      "shorts",
+      "clips"
+    ]
+  },
+  "openQuestions": []
+}

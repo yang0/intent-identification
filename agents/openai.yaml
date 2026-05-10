@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intent Identification"
+  short_description: "Clarify goals and produce a reusable intent contract"
+  default_prompt: "Use $intent-identification when a downstream skill or tool needs a clarified, structured understanding of the user's goal before execution. Ask one clarifying question at a time, prefer multiple-choice where useful, propose 2-3 interpretations or approaches when ambiguity matters, and do not execute any domain-specific action yourself. Your job is to produce a reusable `intent_contract_v1` with either `status: READY` or `status: NEEDS_CLARIFICATION`."
